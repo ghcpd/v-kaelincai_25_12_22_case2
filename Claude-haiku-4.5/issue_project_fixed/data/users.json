@@ -1,0 +1,37 @@
+[
+  {
+    "user_id": "001",
+    "email": "alice@example.com",
+    "password_hash": "134563d4e440f0e418b0f382f23a2cf301af6d7f648ccfae9895018345d779a3",
+    "name": "Alice Chen",
+    "login_type": "email"
+  },
+  {
+    "user_id": "002",
+    "email": "bob@example.com",
+    "password_hash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "name": "Bob Wang",
+    "login_type": "email"
+  },
+  {
+    "user_id": "003",
+    "email": "charlie@example.com",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "name": "Charlie Liu",
+    "login_type": "email"
+  },
+  {
+    "user_id": "google_123456",
+    "email": "newuser@gmail.com",
+    "password_hash": "",
+    "name": "New User",
+    "login_type": "social"
+  },
+  {
+    "user_id": "google_test_123",
+    "email": "socialtest@gmail.com",
+    "password_hash": "",
+    "name": "Social Test User",
+    "login_type": "social"
+  }
+]
